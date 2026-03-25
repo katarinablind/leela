@@ -1,0 +1,38 @@
+{
+  "name": "arboreal",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "soundmap:build": "cd .tmp/tree-music-map/tree-music-map && npm run build",
+    "soundmap:sync": "mkdir -p public/sound-map/assets && cp .tmp/tree-music-map/tree-music-map/dist/index.html public/sound-map/index.html && node -e \"const fs=require('fs');const p='public/sound-map/index.html';let h=fs.readFileSync(p,'utf8');h=h.replace(/src=\\\"\\/assets\\//g,'src=\\\"/sound-map/assets/');fs.writeFileSync(p,h);\" && cp .tmp/tree-music-map/tree-music-map/dist/assets/*.js public/sound-map/assets/",
+    "soundmap:rebuild": "npm run soundmap:build && npm run soundmap:sync"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "gsap": "^3.14.2",
+    "lenis": "^1.3.18",
+    "next": "16.2.1",
+    "postprocessing": "^6.38.3",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "three": "^0.183.2",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.183.1",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.1",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
