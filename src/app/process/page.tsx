@@ -79,7 +79,7 @@ export default function Process() {
           >
             <div className="w-20 h-20 rounded-full bg-white/[0.06] mb-4 overflow-hidden">
               <img
-                src="/assets/Katerina.avif"
+                src="/assets/katerina.avif"
                 alt="Katarina"
                 className="w-full h-full object-cover"
                 style={{ filter: "grayscale(100%)" }}
@@ -101,7 +101,7 @@ export default function Process() {
           >
             <div className="w-20 h-20 rounded-full bg-white/[0.06] mb-4 overflow-hidden">
               <img
-                src="/assets/Chandana.jpeg"
+                src="/assets/chandana.jpeg"
                 alt="Chandana"
                 className="w-full h-full object-cover"
                 style={{ filter: "grayscale(100%)" }}
